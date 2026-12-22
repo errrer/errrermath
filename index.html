@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>errrermath | Library</title>
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button id="menu" aria-label="Show game list">☰</button>
+  <a class="brand" href="#">errrer<b>math</b></a>
+  <nav><a href="#" data-nav="home">Library</a><a href="#favs" data-nav="favs">Favourites</a><a href="#random" id="random">Surprise me</a></nav>
+</header>
+<div class="layout">
+  <aside>
+    <a class="homebtn" href="#">⌂ Home</a>
+    <input id="search" type="search" placeholder="Search games" autocomplete="off">
+    <div id="list"></div>
+  </aside>
+  <main id="main"></main>
+</div>
+<div id="player" hidden>
+  <div class="bar">
+    <button id="back">← Library</button>
+    <span id="ptitle"></span>
+    <span class="spacer"></span>
+    <button id="reload">Restart</button>
+    <button id="full">Fullscreen</button>
+    <a id="newtab" target="_blank" rel="noopener noreferrer">Open in new tab</a>
+  </div>
+  <div id="stage"></div>
+</div>
+<script src="games.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
